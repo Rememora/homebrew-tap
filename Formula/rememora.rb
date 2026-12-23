@@ -4,11 +4,11 @@ class Rememora < Formula
   license "MIT"
 
   if OS.mac?
-    url "https://github.com/Rememora/rememora/releases/download/v1.7.0/rememora-universal-apple-darwin.tar.gz"
-    sha256 "fa5d8e65e081862e38bebc71eb3f7a6ee1da0b727e685e6f92fd73c8b11d94d1"
+    url "https://github.com/Rememora/rememora/releases/download/v2.0.0/rememora-universal-apple-darwin.tar.gz"
+    sha256 "e74a892a7c0097d54e0061fe1bc89682bc3e7a7c6cceed7f11bccea3e4cb1163"
   elsif OS.linux?
-    url "https://github.com/Rememora/rememora/releases/download/v1.7.0/rememora-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "4d2a44009f68bc0a52baf005a6bef2ff1000738997627ebb38cfa5605cb4aacb"
+    url "https://github.com/Rememora/rememora/releases/download/v2.0.0/rememora-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "c239a0c495d5ef9c0b533d94e5f4c7b5a93220c5fcd5520d692ec324504804ca"
   end
 
   def install
